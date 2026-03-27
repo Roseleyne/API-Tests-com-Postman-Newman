@@ -1,0 +1,12 @@
+{
+  "name": "api-tests-postman-newman",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Projeto de portfólio para testes de API com Postman e Newman",
+  "scripts": {
+    "test": "newman run collection.json -e environment.json --reporters cli"
+  },
+  "devDependencies": {
+    "newman": "^6.1.3"
+  }
+}
